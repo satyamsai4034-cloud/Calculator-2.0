@@ -1,0 +1,11 @@
+# Python virtual environment placeholder
+
+This file is a placeholder for a Python virtual environment.
+To create a real virtual environment, run:
+
+    python -m venv .venv
+
+Then activate it with one of:
+
+    .venv\Scripts\activate  # Windows PowerShell / Command Prompt
+    source .venv/bin/activate  # macOS/Linux
